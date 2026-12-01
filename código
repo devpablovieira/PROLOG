@@ -26,4 +26,9 @@ casado(ginny, harry).
 casado(astoria, draco).
 casado(lilym, scorpius).
 
-filho(X, Y):- mae(Y, X) v pai(Y, X)
+genitor(X, Y) :- mae(X, Y); pai(X, Y).
+
+filho(X, Y) :- mae(Y, X); pai(Y, X).
+
+irmao(X, Y) :- filho(genitor(Y, X), X)
+
