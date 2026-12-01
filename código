@@ -1,0 +1,29 @@
+mae(lilyp, harry).
+mae(ginny, james).
+mae(ginny, albus).
+mae(ginny, lilym).
+mae(narcissa, draco).
+mae(astoria, scorpius).
+mae(lilym, zack).
+mae(lilym, chrystopher).
+mae(lilym, leo).
+mae(lilym, alexander).
+
+pai(jamesp, harry).
+pai(harry, james).
+pai(harry, albus).
+pai(harry, lilym).
+pai(lucius, draco).
+pai(draco, scorpius).
+pai(scorpius, zack).
+pai(scorpius, chrystopher).
+pai(scorpius, leo).
+pai(scorpius, alexander).
+
+casado(lilyp, jamesp).
+casado(narcissa, lucius).
+casado(ginny, harry).
+casado(astoria, draco).
+casado(lilym, scorpius).
+
+filho(X, Y):- mae(Y, X) v pai(Y, X)
